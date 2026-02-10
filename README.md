@@ -1,4 +1,4 @@
-# fortnite-performance-dashboard
+# fortnite-stat-deck
 
 This is a gaming data dashboard that shows unique statistics based on the users account
 
